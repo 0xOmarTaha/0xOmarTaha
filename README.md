@@ -6,7 +6,7 @@
 
 ### AI Engineering student at Delta University | Backend AI Engineering intern at FlyRank | Aiming for AI & Data Engineering roles in the Gulf and MENA
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=0xOmarTaha&theme=alduin" alt="0xOmarTaha" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-trophies.devomb.com/?username=0xOmarTaha&theme=alduin" alt="0xOmarTaha" /></a> </p>
 
 - 🔭 Building **[Pathway](https://pathway-delta11.vercel.app)**, a course-planning website for university students
 
@@ -57,6 +57,6 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=0xOmarTaha&show_icons=true&locale=en" alt="0xOmarTaha GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=0xOmarTaha&layout=compact&locale=en" alt="0xOmarTaha top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=0xOmarTaha&show_icons=true&locale=en" alt="0xOmarTaha GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=0xOmarTaha&layout=compact&locale=en" alt="0xOmarTaha top languages" />
 </p>
