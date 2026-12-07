@@ -6,7 +6,7 @@
 
 ### AI Engineering student at Delta University | Backend AI Engineering intern at FlyRank | Aiming for AI & Data Engineering roles in the Gulf and MENA
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=0xOmarTaha" alt="0xOmarTaha" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=0xOmarTaha&theme=alduin" alt="0xOmarTaha" /></a> </p>
 
 - 🔭 Building **[Pathway](https://pathway-delta11.vercel.app)**, a course-planning website for university students
 
